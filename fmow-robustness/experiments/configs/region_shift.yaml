@@ -1,0 +1,15 @@
+experiment: region_shift
+model: resnet18
+pretrained: true
+batch_size: 32
+epochs: 10
+learning_rate: 0.001
+optimizer: adam
+split: region_shift
+train_regions: [Europe, Americas]
+test_regions: [Africa, Asia]
+seed: 42
+device: auto
+num_workers: 4
+save_path: experiments/results/region_shift_resnet18.pt
+log_file: experiments/logs/region_shift_resnet18.log

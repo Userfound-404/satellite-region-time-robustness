@@ -1,0 +1,9 @@
+experiment: calibration
+model: resnet18
+load_from: experiments/results/iid_resnet18.pt
+method: temperature_scaling
+val_split: iid
+seed: 42
+device: auto
+save_path: experiments/results/calibrated_resnet18.pt
+log_file: experiments/logs/calibration_resnet18.log

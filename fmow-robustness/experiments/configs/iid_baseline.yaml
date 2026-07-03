@@ -1,0 +1,13 @@
+experiment: iid_baseline
+model: resnet18
+pretrained: true
+batch_size: 32
+epochs: 10
+learning_rate: 0.001
+optimizer: adam
+split: iid
+seed: 42
+device: auto        # auto = MPS > CUDA > CPU
+num_workers: 4
+save_path: experiments/results/iid_resnet18.pt
+log_file: experiments/logs/iid_resnet18.log
