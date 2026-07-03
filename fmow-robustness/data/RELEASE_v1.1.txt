@@ -1,0 +1,7 @@
+# Release notes for FMoW
+
+## v1.1
+Feb 26, 2021: Changed .npy to .png files to reduce size. This is a lossless change; previous versions are still compatible.
+
+## v1.0
+Dec 9, 2020: First release.
